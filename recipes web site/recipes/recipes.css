@@ -43,3 +43,11 @@ a i.material-icons {
     color: rgb(12, 12, 163);
     text-decoration: none;
 }
+
+.step_notes {
+    margin-left: 0px;
+}
+
+.result_images {
+    margin-left: 10%;
+}
